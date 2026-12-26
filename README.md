@@ -2,7 +2,7 @@
 
 A small, reproducible analysis of public customer-service data: about 484,000 requests that citizens opened with the city of São Paulo's 156 service between July and September 2026. The pipeline downloads the file, cleans it, loads it into SQLite, runs eight SQL queries, draws charts and writes a short report.
 
-> Built with AI assistance, reviewed by me. I am a first-semester computer science student; this is a study project, not professional experience. The numbers come from queries you can run, and the report lists what they cannot tell.
+> Code written by AI agents. I am a first-semester computer science student; this is a study project, not professional experience. The numbers come from queries you can run, and the report lists what they cannot tell.
 
 ## What you get
 
@@ -61,7 +61,7 @@ Privacy: the project never reads street, number, ZIP code or coordinates, and th
 
 ## Em português (resumo)
 
-Análise com SQL e Python de cerca de 484 mil solicitações do SP156 (Prefeitura de São Paulo, dados abertos, licença CC0) do 3º trimestre de 2026. O pipeline baixa o arquivo, limpa, carrega no SQLite, roda 8 consultas, gera gráficos e um relatório com 5 achados, cada um apontando para a consulta que o produziu. Feito com apoio de IA e revisado por mim; é um projeto de estudo, não experiência profissional. Para rodar: os três comandos acima (ou `--sample` para a amostra pequena, sem internet).
+Análise com SQL e Python de cerca de 484 mil solicitações do SP156 (Prefeitura de São Paulo, dados abertos, licença CC0) do 3º trimestre de 2026. O pipeline baixa o arquivo, limpa, carrega no SQLite, roda 8 consultas, gera gráficos e um relatório com 5 achados, cada um apontando para a consulta que o produziu. O código foi escrito por agentes de IA; é um projeto de estudo, não experiência profissional. Para rodar: os três comandos acima (ou `--sample` para a amostra pequena, sem internet).
 
 ## License
 
