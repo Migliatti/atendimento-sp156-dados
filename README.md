@@ -2,6 +2,10 @@
 
 A small, reproducible analysis of public customer-service data: about 484,000 requests that citizens opened with the city of São Paulo's 156 service between July and September 2026. The pipeline downloads the file, cleans it, loads it into SQLite, runs eight SQL queries, draws charts and writes a short report.
 
+![Requests per day, July to September 2026](reports/01_requests_per_day.png)
+
+*Requests opened per day. Weekends get under half of a weekday's volume. More in the [report](reports/relatorio.md).*
+
 > Code written by AI agents. I am a first-semester computer science student; this is a study project, not professional experience. The numbers come from queries you can run, and the report lists what they cannot tell.
 
 ## What you get
@@ -11,8 +15,6 @@ A small, reproducible analysis of public customer-service data: about 484,000 re
 - `sql/`: the schema and 8 queries (volume by month, by day, by theme; top subjects; time to close; backlog; weekday pattern; channels).
 
 Some of what the report says (see it for the exact numbers): about 161 thousand requests per month; four themes hold 58% of the volume; weekends have under half of a weekday's requests; the time to close ranges from the same day to about three weeks depending on the theme; and one theme ("Rua e bairro") holds the largest backlog.
-
-![Requests per day](reports/01_requests_per_day.png)
 
 ## Run it
 
